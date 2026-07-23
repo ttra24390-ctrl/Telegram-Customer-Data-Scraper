@@ -1,0 +1,13 @@
+.streamlit/secrets.toml
+*.session
+*.session-journal
+tg_sessions/
+*.json
+__pycache__/
+.env
+*.pem
+*.key
+*.p12
+*.pfx
+.vscode/
+*.pyc

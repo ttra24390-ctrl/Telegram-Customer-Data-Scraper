@@ -1,0 +1,9 @@
+streamlit
+pandas
+pytz
+gspread
+telethon
+oauth2client
+google-auth
+openpyxl
+python-dotenv
